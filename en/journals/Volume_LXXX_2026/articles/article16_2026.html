@@ -7,6 +7,9 @@
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300normal,300italic,400normal,400italic,600normal,600italic,700normal,700italic,800normal,800italic&amp;subset=all" rel="stylesheet" type="text/css" />
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="../../../../styles/index.css">
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" crossorigin="anonymous"></script>
 </head>
 <body>
   <div class="bg-dark row align-items-center mx-0" style="text-align:center;height:100%;">
@@ -15,13 +18,19 @@
     <div class="col-3"><a href="http://znc.com.ua/ukr/index.php" target="_blank"><img src="../../../../images/zsc.png" /></a></div>
   </div>
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="collapse navbar-collapse"><ul class="navbar-nav mr-auto mt-2 mt-lg-0" style="margin:0 auto;">
-      <li class="nav-item"><a class="nav-link" href="../../../../index.html">Information</a></li>
-      <li class="nav-item"><a class="nav-link" href="../../../archive.html">Archive</a></li>
-      <li class="nav-item"><a class="nav-link" href="../../../authors.html">For authors</a></li>
-      <li class="nav-item"><a class="nav-link" href="../../../contacts.html">Contacts</a></li>
-      <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">EN</a><div class="dropdown-menu"><a class="dropdown-item" href="../../../../ua/journals/Volume_LXXX_2026/articles/article16_2026.html">UA</a></div></li>
-    </ul></div>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+      <ul class="navbar-nav mr-auto mt-2 mt-lg-0" style="margin:0 auto;">
+        <li class="nav-item"><a class="nav-link" href="../../../../index.html">Information</a></li>
+        <li class="nav-item"><a class="nav-link" href="../../../archive.html">Archive</a></li>
+        <li class="nav-item"><a class="nav-link" href="../../../authors.html">For authors</a></li>
+        <li class="nav-item"><a class="nav-link" href="../../../contacts.html">Contacts</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">EN</a>
+          <div class="dropdown-menu" aria-labelledby="navbarDropdown"><a class="dropdown-item" href="../../../../ua/journals/Volume_LXXX_2026/articles/article16_2026.html">UA</a></div>
+        </li>
+      </ul>
+    </div>
   </nav>
   <main>
     <p><a href="../../../archive.html">Archive</a> / <a href="../Volume_LXXX_2026.html">Volume LXXX 2026</a></p>
